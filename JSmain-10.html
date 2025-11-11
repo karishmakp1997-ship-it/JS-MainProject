@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Attendance Management</title>
+  <link rel="stylesheet" href="main10.css">
+ 
+</head>
+<body>
+  <div class="container">
+    <h2>👨‍💼 Employee Attendance Management</h2>
+
+    <form id="employeeForm">
+      <input type="text" id="empName" placeholder="Employee Name" required>
+      <input type="text" id="empID" placeholder="Employee ID" required>
+      <select id="empDept" required>
+        <option value="">Select Department</option>
+        <option value="HR">HR</option>
+        <option value="IT">IT</option>
+        <option value="Finance">Finance</option>
+        <option value="Marketing">Marketing</option>
+      </select>
+      <button type="submit">Add Employee</button>
+    </form>
+
+    <div class="filters">
+      <select id="filterDept">
+        <option value="All">All Departments</option>
+        <option value="HR">HR</option>
+        <option value="IT">IT</option>
+        <option value="Finance">Finance</option>
+        <option value="Marketing">Marketing</option>
+      </select>
+
+      <select id="filterStatus">
+        <option value="All">All Status</option>
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+      </select>
+
+      <select id="sortOption">
+        <option value="none">Sort By</option>
+        <option value="name">Name</option>
+        <option value="attendance">Total Present</option>
+      </select>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>ID</th>
+          <th>Department</th>
+          <th>Attendance</th>
+          <th>Total Present</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="employeeTable"></tbody>
+    </table>
+  </div>
+<script src="main10.js"></script>
+</body>
+</html>

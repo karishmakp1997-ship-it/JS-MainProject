@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager / To-Do List</title>
+  <link rel="stylesheet" href="main8.css">
+
+</head>
+<body>
+
+  <div class="container">
+    <h2>📝 Task Manager</h2>
+
+    <form id="taskForm">
+      <input type="text" id="taskTitle" placeholder="Task title..." required>
+      <input type="date" id="dueDate" required>
+      <select id="category">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Study">Study</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="filters">
+      <select id="filterStatus">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+
+      <select id="sortDate">
+        <option value="none">Sort by Date</option>
+        <option value="asc">Oldest → Newest</option>
+        <option value="desc">Newest → Oldest</option>
+      </select>
+    </div>
+
+    <ul class="task-list" id="taskList"></ul>
+  </div>
+  <script src="main8.js"></script>
+
+</body>
+</html>
